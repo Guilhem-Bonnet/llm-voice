@@ -2,7 +2,7 @@
 # Versions figées sur la copie locale prouvée (~/.llm-voice/voices-lab/qwen3/extras/, banc de
 # 2026-11) et, pour librosa, sur l'image deploy-chatterbox:latest. Python 3.10.
 # qwen-tts lui-même s'installe à part, --no-deps : il réclame gradio, inutile au serveur.
-transformers==4.57.3
+transformers==5.25.0
 tokenizers==0.22.2
 huggingface_hub==0.36.2
 accelerate==1.12.0
